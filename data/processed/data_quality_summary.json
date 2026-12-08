@@ -1,0 +1,9 @@
+{
+  "laikotarpis_utc": "2019-01-01 00:00:00+00:00 – 2026-11-30 23:00:00+00:00",
+  "valandų": 69384,
+  "LT kainų trūksta po paruošimo": 0,
+  "LT kainų interpoliuota": 0,
+  "neigiamų LT kainų valandų": 550,
+  "LT kaina min": -56.55,
+  "LT kaina max": 4000.0
+}
