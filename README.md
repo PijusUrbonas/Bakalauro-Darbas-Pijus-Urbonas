@@ -20,12 +20,16 @@ Išanalizuoti, kaip atsinaujinanti energija, elektros vartojimas, orai ir reikš
 | Open-Meteo | Valandiniai orų duomenys (Vilnius, Kaunas, Klaipėda) | https://open-meteo.com/en/docs/historical-weather-api |
 | ENTSO-E Transparency Platform | Vartojimas, gamyba pagal šaltinį (planuojama) | https://transparency.entsoe.eu/ |
 
+Tikslinis kintamasis: Lietuvos zonos paros prieš rinkos elektros kaina, EUR/MWh.
+
 ## Struktūra
 - `data/` – neapdoroti (`raw/`) ir paruošti (`processed/`) duomenys
 - `notebooks/` – `01` duomenų surinkimas ir paruošimas, `02` tiriamoji analizė (EDA)
 - `figures/` – grafikai
-- `reports/` – tyrimo pasiūlymas, EDA ataskaita
+- `reports/` – tyrimo pasiūlymas ir EDA ataskaita
 
 ## Paleidimas
+```
 pip install -r requirements.txt
-Paleisti `notebooks/01_...ipynb`, tada `notebooks/02_...ipynb`.
+```
+Paleisti `notebooks/01_duomenu_surinkimas_ir_paruosimas.ipynb`, tada `notebooks/02_tiriamoji_analize_EDA.ipynb`.
