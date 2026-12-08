@@ -1,29 +1,31 @@
-# Lietuvos elektros biržos kainų prognozavimas mašininio mokymosi metodais
+# Lietuvos elektros biržos kainų veiksnių analizė ir prognozavimas atsižvelgiant į atsinaujinančios energijos ir rinkos įvykių poveikį
 
-Kursinio darbo projektas. Autorius: Pijus Urbonas, Klaipėdos universitetas, Informatika (duomenų analitika).
+**EN:** Analysis and Forecasting of Price Drivers on the Lithuanian Electricity Exchange, Accounting for the Impact of Renewable Energy and Market Events
 
-## Darbo tema
-Lietuvos elektros biržos kainų prognozavimas mašininio mokymosi metodais.
+Autorius: Pijus Urbonas (JNIN23), Klaipėdos universitetas, Informatika (duomenų analitika)
+Vadovė: doc. dr. Dalia Baziukė
 
 ## Tyrimo tikslas
-Ištirti, kas lemia Lietuvos elektros biržos kainas, ir palyginti modelius, prognozuojančius jas savaitei į priekį.
+Išanalizuoti, kaip atsinaujinanti energija, elektros vartojimas, orai ir reikšmingi rinkos įvykiai veikia Lietuvos elektros biržos kainas, ir įvertinti, ar šių veiksnių įtraukimas pagerina kainų prognozę.
 
-## Tyrimo klausimas
-Ar mašininio mokymosi modelis (XGBoost), naudojantis orų ir elektros gamybos duomenis, prognozuoja Lietuvos zonos paros prieš (day-ahead) elektros kainas savaitei į priekį tiksliau nei paprastas atskaitos modelis (kaina prieš savaitę)?
+## Tyrimo klausimai
+- **TK1.** Kurie veiksniai labiausiai susiję su Lietuvos zonos elektros kainomis?
+- **TK2.** Kaip Estlink 2 gedimas ir 2025 m. sinchronizacija pakeitė kainų lygį ir svyravimus?
+- **TK3.** Ar veiksnių įtraukimas sumažina prognozės paklaidą, palyginti su modeliu tik su istorinėmis kainomis?
 
 ## Duomenų šaltiniai
 | Šaltinis | Duomenys | Nuoroda |
 |---|---|---|
-| ENTSO-E Transparency Platform | Valandinės LT zonos biržos kainos, vartojimas, gamyba pagal šaltinį | https://transparency.entsoe.eu/ |
-| Open-Meteo | Istoriniai orų duomenys: temperatūra, vėjas, saulės spinduliuotė | https://open-meteo.com/en/docs/historical-weather-api |
+| Elering API (Nord Pool kainos) | LT, LV, EE, FI paros prieš kainos | https://dashboard.elering.ee/api/nps/price |
+| Open-Meteo | Valandiniai orų duomenys (Vilnius, Kaunas, Klaipėda) | https://open-meteo.com/en/docs/historical-weather-api |
+| ENTSO-E Transparency Platform | Vartojimas, gamyba pagal šaltinį (planuojama) | https://transparency.entsoe.eu/ |
 
-Tikslinis kintamasis: paros prieš elektros kaina Lietuvos zonoje, EUR/MWh.
+## Struktūra
+- `data/` – neapdoroti (`raw/`) ir paruošti (`processed/`) duomenys
+- `notebooks/` – `01` duomenų surinkimas ir paruošimas, `02` tiriamoji analizė (EDA)
+- `figures/` – grafikai
+- `reports/` – tyrimo pasiūlymas, EDA ataskaita
 
-## Projekto struktūra
-- `data/` – neapdoroti ir paruošti duomenys
-- `notebooks/` – Jupyter užrašinės analizei ir modeliams
-- `figures/` – grafikai ir vizualizacijos
-- `reports/` – kursinio darbo ataskaitos ir juodraščiai
-
-## Įrankiai
-Python, pandas, scikit-learn, XGBoost, Jupyter.
+## Paleidimas
+pip install -r requirements.txt
+Paleisti `notebooks/01_...ipynb`, tada `notebooks/02_...ipynb`.
