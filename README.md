@@ -26,7 +26,7 @@ Tikslinis kintamasis: Lietuvos zonos paros prieš rinkos elektros kaina, EUR/MWh
 - `data/` – neapdoroti (`raw/`) ir paruošti (`processed/`) duomenys
 - `notebooks/` – `01` duomenų surinkimas ir paruošimas, `02` tiriamoji analizė (EDA)
 - `figures/` – grafikai
-- `reports/` – tyrimo pasiūlymas ir EDA ataskaita
+- `reports/` – kursinio projekto tarpinė ataskaita (PDF), EDA ataskaita ir rezultatų lentelės
 
 ## Paleidimas
 ```
